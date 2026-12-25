@@ -1,6 +1,6 @@
 # Atelier — Editorial E-Commerce Storefront
 
-A responsive React e-commerce web application built for **Assignment No. 3: React-Based Web Application** (`Web Application Development`).
+A responsive React e-commerce web application
 
 Atelier presents a calm, editorial storefront inspired by minimalist luxury retail — warm linen surfaces, hairline structural rules, Cormorant Garamond + Plus Jakarta Sans typography, live REST API product data, and a persistent shopping bag.
 
