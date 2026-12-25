@@ -49,7 +49,9 @@ const CartPage = () => {
           </div>
           <h1 className="section-heading">Shopping Bag</h1>
         </div>
-        <span className="eyebrow tabular">{summary.itemCount} items</span>
+        <span className="eyebrow tabular">
+          {summary.itemCount} {summary.itemCount === 1 ? 'item' : 'items'}
+        </span>
       </div>
 
       <div className="split-page-grid">
@@ -89,7 +91,7 @@ const CartPage = () => {
                 </div>
               </div>
 
-              <div>
+              <div className="cart-qty-cell">
                 <div className="qty-stepper">
                   <button
                     type="button"
@@ -109,7 +111,7 @@ const CartPage = () => {
                 </div>
               </div>
 
-              <div className="tabular" style={{ textAlign: 'right', fontWeight: 500, fontSize: '14.5px' }}>
+              <div className="cart-total-cell tabular" style={{ textAlign: 'right', fontWeight: 500, fontSize: '14.5px' }}>
                 {formatPrice(item.price * item.quantity)}
               </div>
             </div>

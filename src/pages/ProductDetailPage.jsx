@@ -153,7 +153,9 @@ const ProductDetailPage = () => {
             <span className="rating-inline tabular">
               <Star size={14} fill="currentColor" strokeWidth={1.2} />
               {product.rating.toFixed(1)}
-              <span>({product.reviews.length} reviews)</span>
+              <span>
+                ({product.reviews.length} {product.reviews.length === 1 ? 'review' : 'reviews'})
+              </span>
             </span>
           </div>
 

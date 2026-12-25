@@ -80,7 +80,9 @@ const ShopPage = () => {
           </h1>
         </div>
         <span className="eyebrow tabular">
-          {loading ? 'Loading...' : `${filteredProducts.length} pieces`}
+          {loading
+            ? 'Loading...'
+            : `${filteredProducts.length} ${filteredProducts.length === 1 ? 'piece' : 'pieces'}`}
         </span>
       </div>
 

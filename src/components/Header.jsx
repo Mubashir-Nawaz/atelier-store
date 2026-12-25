@@ -1,20 +1,48 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, NavLink, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, Search, ShoppingBag, X } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { useProducts } from '../context/ProductContext';
 import { formatPrice, getCategoryLabel } from '../utils/formatters';
 import ProductImage from './ProductImage';
 
+const BANNER_STORAGE_KEY = 'atelier_banner_dismissed';
+
+const readBannerVisible = () => {
+  try {
+    return window.sessionStorage.getItem(BANNER_STORAGE_KEY) !== '1';
+  } catch {
+    return true;
+  }
+};
+
 const Header = () => {
   const { summary, setIsDrawerOpen } = useCart();
   const { products } = useProducts();
   const navigate = useNavigate();
+  const location = useLocation();
 
+  const [bannerVisible, setBannerVisible] = useState(readBannerVisible);
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const searchInputRef = useRef(null);
+
+  const activeCategory = new URLSearchParams(location.search).get('category') || '';
+  const isHomeRoute = location.pathname === '/';
+  const isShopRoute = location.pathname === '/shop';
+  const isFragranceActive = isShopRoute && activeCategory === 'fragrances';
+  const isHomeDecorActive = isShopRoute && activeCategory === 'home-decoration';
+  const isAllShopActive = isShopRoute && !isFragranceActive && !isHomeDecorActive;
+
+  const dismissBanner = () => {
+    setBannerVisible(false);
+    try {
+      window.sessionStorage.setItem(BANNER_STORAGE_KEY, '1');
+    } catch {
+      // Ignore storage errors in restricted browsing modes
+    }
+  };
 
   const closeMenu = () => setMenuOpen(false);
   const closeSearch = () => {
@@ -58,24 +86,43 @@ const Header = () => {
 
   return (
     <>
-      <div className="announcement">
-        Complimentary shipping on orders above $120 &mdash; Use code ATELIER10 for 10% off
-      </div>
+      {bannerVisible && (
+        <div className="announcement" role="region" aria-label="Store promotion">
+          <p className="announcement-text">
+            Complimentary shipping on orders above $120 &mdash; Use code ATELIER10 for 10% off
+          </p>
+          <button
+            type="button"
+            className="announcement-close"
+            aria-label="Dismiss announcement"
+            onClick={dismissBanner}
+          >
+            <X size={14} strokeWidth={1.6} />
+          </button>
+        </div>
+      )}
+
       <header className="site-header">
         <div className="container header-inner">
           <nav className="header-nav" aria-label="Primary">
-            <NavLink to="/" end className="nav-link">
+            <Link to="/" className={`nav-link ${isHomeRoute ? 'active' : ''}`}>
               Journal
-            </NavLink>
-            <NavLink to="/shop" className="nav-link">
+            </Link>
+            <Link to="/shop" className={`nav-link ${isAllShopActive ? 'active' : ''}`}>
               Shop
-            </NavLink>
-            <NavLink to="/shop?category=fragrances" className="nav-link">
+            </Link>
+            <Link
+              to="/shop?category=fragrances"
+              className={`nav-link ${isFragranceActive ? 'active' : ''}`}
+            >
               Fragrance
-            </NavLink>
-            <NavLink to="/shop?category=home-decoration" className="nav-link">
+            </Link>
+            <Link
+              to="/shop?category=home-decoration"
+              className={`nav-link ${isHomeDecorActive ? 'active' : ''}`}
+            >
               Home
-            </NavLink>
+            </Link>
           </nav>
 
           <button
@@ -91,7 +138,14 @@ const Header = () => {
             {menuOpen ? <X size={19} strokeWidth={1.5} /> : <Menu size={19} strokeWidth={1.5} />}
           </button>
 
-          <Link to="/" className="brand-mark" onClick={() => { closeMenu(); closeSearch(); }}>
+          <Link
+            to="/"
+            className="brand-mark"
+            onClick={() => {
+              closeMenu();
+              closeSearch();
+            }}
+          >
             Atelier
           </Link>
 
@@ -112,7 +166,7 @@ const Header = () => {
             <button
               type="button"
               className="icon-btn tabular"
-              aria-label={`Open shopping bag with ${summary.itemCount} items`}
+              aria-label={`Open shopping bag with ${summary.itemCount} ${summary.itemCount === 1 ? 'item' : 'items'}`}
               onClick={() => {
                 closeSearch();
                 setIsDrawerOpen(true);
@@ -136,7 +190,7 @@ const Header = () => {
                   value={searchQuery}
                   onChange={(event) => setSearchQuery(event.target.value)}
                 />
-                <button type="submit" className="btn-text">
+                <button type="submit" className="btn-text search-submit-btn">
                   Search
                 </button>
               </form>
@@ -182,7 +236,7 @@ const Header = () => {
         {menuOpen && (
           <nav className="mobile-nav" aria-label="Mobile navigation">
             <Link to="/" onClick={closeMenu}>
-              Home
+              Journal
             </Link>
             <Link to="/shop" onClick={closeMenu}>
               All Objects
@@ -194,7 +248,16 @@ const Header = () => {
               Skin Care
             </Link>
             <Link to="/shop?category=home-decoration" onClick={closeMenu}>
-              Home
+              Home Objects
+            </Link>
+            <Link to="/shop?category=womens-bags" onClick={closeMenu}>
+              Carry
+            </Link>
+            <Link to="/shop?category=sunglasses" onClick={closeMenu}>
+              Eyewear
+            </Link>
+            <Link to="/shop?category=furniture" onClick={closeMenu}>
+              Living
             </Link>
             <Link to="/cart" onClick={closeMenu}>
               Shopping Bag ({summary.itemCount})

@@ -1,22 +1,45 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useProducts } from '../context/ProductContext';
 import ProductCard from '../components/ProductCard';
 import LoadingGrid from '../components/LoadingGrid';
-import { CURATED_CATEGORIES, formatPrice } from '../utils/formatters';
-import { getEditorialImage } from '../utils/editorialImages';
-import ProductImage from '../components/ProductImage';
+import FeaturedShowcase from '../components/FeaturedShowcase';
+import { CURATED_CATEGORIES } from '../utils/formatters';
 
 const HomePage = () => {
   const { products, loading, error, retryLoad } = useProducts();
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState({ type: '', message: '' });
+  const [featuredIndex, setFeaturedIndex] = useState(0);
 
-  const heroProduct =
-    products.find((item) => item.category === 'fragrances' && item.id === 7) ||
-    products.find((item) => item.category === 'fragrances') ||
-    products[0];
+  // One signature piece per department for the hero liquid showcase, opening on Chanel Coco Noir
+  const featuredSlides = useMemo(() => {
+    if (products.length === 0) return [];
+    const primary =
+      products.find((item) => item.category === 'fragrances' && item.id === 7) ||
+      products.find((item) => item.category === 'fragrances') ||
+      products[0];
+    const picked = [primary];
+    const seenCategories = new Set([primary.category]);
+    const preferredOrder = ['home-decoration', 'womens-bags', 'sunglasses', 'furniture'];
+
+    preferredOrder.forEach((slug) => {
+      const candidate = products.find(
+        (item) => item.category === slug && !seenCategories.has(item.category),
+      );
+      if (candidate) {
+        picked.push(candidate);
+        seenCategories.add(candidate.category);
+      }
+    });
+
+    return picked;
+  }, [products]);
+
+  const safeFeaturedIndex =
+    featuredSlides.length > 0 ? featuredIndex % featuredSlides.length : 0;
+  const heroProduct = featuredSlides[safeFeaturedIndex] || products[0];
 
   const featuredProducts = products.slice(0, 8);
 
@@ -52,46 +75,49 @@ const HomePage = () => {
       <section className="hero">
         <div className="container hero-grid">
           <div className="hero-copy">
-            <span className="eyebrow">Autumn / Winter Edition</span>
-            <h1 className="hero-title">Everyday objects, quietly elevated.</h1>
-            <p className="hero-lead">Fragrance, skincare, home &amp; carry — chosen slowly.</p>
+            <span className="hero-eyebrow">
+              <span className="hero-eyebrow-rule" aria-hidden="true" />
+              <span>Autumn / Winter Edition</span>
+            </span>
+
+            <h1 className="hero-title">
+              Everyday objects, <em>quietly</em> elevated.
+            </h1>
+
+            <p className="hero-lead">
+              Fragrance, skincare, home, eyewear &amp; carry — thoughtfully selected for calm,
+              lasting everyday living.
+            </p>
+
             <div className="hero-actions">
-              <Link to="/shop" className="btn btn-primary">
-                Explore Collection
+              <Link to="/shop" className="btn btn-primary hero-cta-primary">
+                <span>Explore Collection</span>
+                <ArrowRight size={14} strokeWidth={1.6} />
               </Link>
-              <Link to={heroProduct ? `/product/${heroProduct.id}` : '/shop'} className="btn-text">
-                View Featured Piece <ArrowRight size={14} strokeWidth={1.6} />
+              <Link
+                to={heroProduct ? `/product/${heroProduct.id}` : '/shop'}
+                className="btn-text hero-cta-secondary"
+              >
+                <span>View Featured Piece</span>
+                <ArrowRight size={14} strokeWidth={1.6} />
               </Link>
+            </div>
+
+            <div className="hero-footnote">
+              <span>Small-batch curation</span>
+              <span className="hero-footnote-dot" aria-hidden="true" />
+              <span>Free shipping over $120</span>
+              <span className="hero-footnote-dot" aria-hidden="true" />
+              <span>30-day returns</span>
             </div>
           </div>
 
-          <div className="hero-visual">
-            <div className="hero-image-stage">
-              <ProductImage
-                src={
-                  heroProduct?.images?.[0] ||
-                  heroProduct?.thumbnail ||
-                  getEditorialImage('fragrances')
-                }
-                fallbackSrc={heroProduct?.fallbackThumbnail}
-                category={heroProduct?.category || 'fragrances'}
-                alt={heroProduct ? heroProduct.title : 'Atelier signature fragrance'}
-              />
-            </div>
-            {heroProduct && (
-              <div className="hero-caption">
-                <div>
-                  <div className="eyebrow">Featured Edit</div>
-                  <Link to={`/product/${heroProduct.id}`} className="hero-caption-title">
-                    {heroProduct.title}
-                  </Link>
-                </div>
-                <span className="tabular" style={{ fontWeight: 500 }}>
-                  {formatPrice(heroProduct.price)}
-                </span>
-              </div>
-            )}
-          </div>
+          <FeaturedShowcase
+            slides={featuredSlides}
+            loading={loading}
+            activeIndex={safeFeaturedIndex}
+            onChangeIndex={setFeaturedIndex}
+          />
         </div>
       </section>
 
@@ -158,9 +184,15 @@ const HomePage = () => {
               </button>
             </div>
           ) : (
-            <div className="product-grid">
-              {featuredProducts.map((product) => (
-                <ProductCard key={product.id} product={product} />
+            <div className="product-grid featured-grid">
+              {featuredProducts.map((product, index) => (
+                <div
+                  key={product.id}
+                  className="featured-card-slot"
+                  style={{ '--card-index': index }}
+                >
+                  <ProductCard product={product} />
+                </div>
               ))}
             </div>
           )}

@@ -232,3 +232,12 @@ ol {
     transform: translateY(0);
   }
 }
+
+@media (max-width: 600px) {
+  .toast {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    justify-content: center;
+  }
+}
