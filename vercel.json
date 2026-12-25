@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/products/:path*",
+      "destination": "https://dummyjson.com/products/:path*"
+    },
+    {
+      "source": "/cdn-images/:path*",
+      "destination": "https://cdn.dummyjson.com/product-images/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

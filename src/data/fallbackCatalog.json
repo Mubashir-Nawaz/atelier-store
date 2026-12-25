@@ -1,0 +1,1730 @@
+[
+  {
+    "id": 6,
+    "title": "Calvin Klein CK One",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "category": "fragrances",
+    "price": 49.99,
+    "discountPercentage": 1.89,
+    "rating": 4.37,
+    "stock": 29,
+    "tags": [
+      "fragrances",
+      "perfumes"
+    ],
+    "brand": "Calvin Klein",
+    "sku": "FRA-CAL-CAL-006",
+    "weight": 7,
+    "dimensions": {
+      "width": 29.36,
+      "height": 27.76,
+      "depth": 20.72
+    },
+    "warrantyInformation": "1 week warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 2,
+        "comment": "Very disappointed!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Layla Young",
+        "reviewerEmail": "layla.young@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Daniel Cook",
+        "reviewerEmail": "daniel.cook@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Not as described!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Jacob Cooper",
+        "reviewerEmail": "jacob.cooper@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 9,
+    "meta": {
+      "createdAt": "2025-02-27T22:08:36.617Z",
+      "updatedAt": "2025-10-23T02:22:36.410Z",
+      "barcode": "2451534060749",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+  },
+  {
+    "id": 118,
+    "title": "Attitude Super Leaves Hand Soap",
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "category": "skin-care",
+    "price": 8.99,
+    "discountPercentage": 18.49,
+    "rating": 3.19,
+    "stock": 94,
+    "tags": [
+      "personal care",
+      "hand soap"
+    ],
+    "brand": "Attitude",
+    "sku": "SKI-ATT-ATT-118",
+    "weight": 1,
+    "dimensions": {
+      "width": 14.05,
+      "height": 8.3,
+      "depth": 16.62
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Very satisfied!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Liam Garcia",
+        "reviewerEmail": "liam.garcia@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Victoria McDonald",
+        "reviewerEmail": "victoria.mcdonald@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Hannah Robinson",
+        "reviewerEmail": "hannah.robinson@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "60 days return policy",
+    "minimumOrderQuantity": 41,
+    "meta": {
+      "createdAt": "2024-11-08T06:56:56.188Z",
+      "updatedAt": "2025-08-16T09:06:36.860Z",
+      "barcode": "3566048905322",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/2.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp"
+  },
+  {
+    "id": 43,
+    "title": "Decoration Swing",
+    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+    "category": "home-decoration",
+    "price": 59.99,
+    "discountPercentage": 10.41,
+    "rating": 3.16,
+    "stock": 47,
+    "tags": [
+      "home decor",
+      "swing"
+    ],
+    "sku": "HOM-BRD-DEC-043",
+    "weight": 4,
+    "dimensions": {
+      "width": 23.84,
+      "height": 15.19,
+      "depth": 26.05
+    },
+    "warrantyInformation": "1 week warranty",
+    "shippingInformation": "Ships in 1 month",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 1,
+        "comment": "Would not buy again!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Daniel Cook",
+        "reviewerEmail": "daniel.cook@x.dummyjson.com"
+      },
+      {
+        "rating": 2,
+        "comment": "Poor quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Hunter Gordon",
+        "reviewerEmail": "hunter.gordon@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Very unhappy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Stella Morris",
+        "reviewerEmail": "stella.morris@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 8,
+    "meta": {
+      "createdAt": "2026-07-18T21:37:59.195Z",
+      "updatedAt": "2026-08-16T08:41:15.136Z",
+      "barcode": "9646971048759",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/2.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp"
+  },
+  {
+    "id": 172,
+    "title": "Blue Women's Handbag",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "category": "womens-bags",
+    "price": 49.99,
+    "discountPercentage": 17.88,
+    "rating": 2.92,
+    "stock": 76,
+    "tags": [
+      "fashion accessories",
+      "handbags"
+    ],
+    "brand": "Fashionista",
+    "sku": "WOM-FAS-BLU-172",
+    "weight": 7,
+    "dimensions": {
+      "width": 14.12,
+      "height": 11.89,
+      "depth": 25.69
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 1 week",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Waste of money!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Grace Perry",
+        "reviewerEmail": "grace.perry@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Not worth the price!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Evelyn Sanchez",
+        "reviewerEmail": "evelyn.sanchez@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly impressed!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Eli Ward",
+        "reviewerEmail": "eli.ward@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 5,
+    "meta": {
+      "createdAt": "2026-06-27T22:15:50.768Z",
+      "updatedAt": "2026-06-28T15:34:32.415Z",
+      "barcode": "0558998280008",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp"
+  },
+  {
+    "id": 154,
+    "title": "Black Sun Glasses",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "category": "sunglasses",
+    "price": 29.99,
+    "discountPercentage": 4.94,
+    "rating": 4.41,
+    "stock": 60,
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "brand": "Fashion Shades",
+    "sku": "SUN-FAS-BLA-154",
+    "weight": 1,
+    "dimensions": {
+      "width": 18.51,
+      "height": 15.69,
+      "depth": 10.11
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Would not recommend!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Jonathan Pierce",
+        "reviewerEmail": "jonathan.pierce@x.dummyjson.com"
+      },
+      {
+        "rating": 2,
+        "comment": "Disappointing product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Owen Fisher",
+        "reviewerEmail": "owen.fisher@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Samantha Martinez",
+        "reviewerEmail": "samantha.martinez@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 17,
+    "meta": {
+      "createdAt": "2025-09-07T18:03:27.535Z",
+      "updatedAt": "2026-01-09T09:29:38.063Z",
+      "barcode": "1045032983803",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+  },
+  {
+    "id": 11,
+    "title": "Annibale Colombo Bed",
+    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+    "category": "furniture",
+    "price": 1899.99,
+    "discountPercentage": 8.57,
+    "rating": 4.77,
+    "stock": 88,
+    "tags": [
+      "furniture",
+      "beds"
+    ],
+    "brand": "Annibale Colombo",
+    "sku": "FUR-ANN-ANN-011",
+    "weight": 10,
+    "dimensions": {
+      "width": 28.16,
+      "height": 25.36,
+      "depth": 17.28
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 1 month",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 2,
+        "comment": "Would not recommend!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Christopher West",
+        "reviewerEmail": "christopher.west@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly impressed!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Vivian Carter",
+        "reviewerEmail": "vivian.carter@x.dummyjson.com"
+      },
+      {
+        "rating": 1,
+        "comment": "Poor quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Mason Wright",
+        "reviewerEmail": "mason.wright@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "No return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2026-05-31T06:08:47.181Z",
+      "updatedAt": "2026-06-02T19:49:21.474Z",
+      "barcode": "3610757456581",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+  },
+  {
+    "id": 7,
+    "title": "Chanel Coco Noir Eau De",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "category": "fragrances",
+    "price": 129.99,
+    "discountPercentage": 16.51,
+    "rating": 4.26,
+    "stock": 58,
+    "tags": [
+      "fragrances",
+      "perfumes"
+    ],
+    "brand": "Chanel",
+    "sku": "FRA-CHA-CHA-007",
+    "weight": 7,
+    "dimensions": {
+      "width": 24.5,
+      "height": 25.7,
+      "depth": 25.98
+    },
+    "warrantyInformation": "3 year warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Highly impressed!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Ruby Andrews",
+        "reviewerEmail": "ruby.andrews@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Awesome product!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Leah Henderson",
+        "reviewerEmail": "leah.henderson@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Xavier Wright",
+        "reviewerEmail": "xavier.wright@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "No return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-04-13T12:15:53.051Z",
+      "updatedAt": "2025-12-23T23:46:02.892Z",
+      "barcode": "4091737746820",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 119,
+    "title": "Olay Ultra Moisture Shea Butter Body Wash",
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "category": "skin-care",
+    "price": 12.99,
+    "discountPercentage": 16.39,
+    "rating": 4.51,
+    "stock": 34,
+    "tags": [
+      "personal care",
+      "body wash"
+    ],
+    "brand": "Olay",
+    "sku": "SKI-OLA-OLA-119",
+    "weight": 4,
+    "dimensions": {
+      "width": 25.23,
+      "height": 28.33,
+      "depth": 11.89
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Very satisfied!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Abigail Rivera",
+        "reviewerEmail": "abigail.rivera@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great value for money!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Hunter Gordon",
+        "reviewerEmail": "hunter.gordon@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Very pleased!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Zoe Bennett",
+        "reviewerEmail": "zoe.bennett@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 33,
+    "meta": {
+      "createdAt": "2025-08-13T23:30:51.037Z",
+      "updatedAt": "2025-11-16T11:00:45.621Z",
+      "barcode": "6532659691643",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/2.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp"
+  },
+  {
+    "id": 44,
+    "title": "Family Tree Photo Frame",
+    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+    "category": "home-decoration",
+    "price": 29.99,
+    "discountPercentage": 14.87,
+    "rating": 4.53,
+    "stock": 77,
+    "tags": [
+      "home decor",
+      "photo frame"
+    ],
+    "sku": "HOM-BRD-FAM-044",
+    "weight": 1,
+    "dimensions": {
+      "width": 17.27,
+      "height": 14.81,
+      "depth": 29.11
+    },
+    "warrantyInformation": "1 month warranty",
+    "shippingInformation": "Ships in 2 weeks",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Highly impressed!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Oscar Powers",
+        "reviewerEmail": "oscar.powers@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Austin Hudson",
+        "reviewerEmail": "austin.hudson@x.dummyjson.com"
+      },
+      {
+        "rating": 2,
+        "comment": "Very dissatisfied!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Luke Cooper",
+        "reviewerEmail": "luke.cooper@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "No return policy",
+    "minimumOrderQuantity": 15,
+    "meta": {
+      "createdAt": "2026-06-20T03:35:15.738Z",
+      "updatedAt": "2026-07-02T07:14:15.954Z",
+      "barcode": "5398738320864",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp"
+  },
+  {
+    "id": 173,
+    "title": "Heshe Women's Leather Bag",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "category": "womens-bags",
+    "price": 129.99,
+    "discountPercentage": 3.87,
+    "rating": 4.92,
+    "stock": 99,
+    "tags": [
+      "fashion accessories",
+      "leather bags"
+    ],
+    "brand": "Heshe",
+    "sku": "WOM-HES-HES-173",
+    "weight": 3,
+    "dimensions": {
+      "width": 28.66,
+      "height": 20.56,
+      "depth": 6.62
+    },
+    "warrantyInformation": "5 year warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Hunter Gordon",
+        "reviewerEmail": "hunter.gordon@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Awesome product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Mason Parker",
+        "reviewerEmail": "mason.parker@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Awesome product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "William Gonzalez",
+        "reviewerEmail": "william.gonzalez@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 5,
+    "meta": {
+      "createdAt": "2026-05-10T11:36:16.743Z",
+      "updatedAt": "2026-05-14T13:38:36.163Z",
+      "barcode": "4616258239513",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp"
+  },
+  {
+    "id": 155,
+    "title": "Classic Sun Glasses",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "category": "sunglasses",
+    "price": 24.99,
+    "discountPercentage": 4.94,
+    "rating": 3.86,
+    "stock": 1,
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "brand": "Fashion Shades",
+    "sku": "SUN-FAS-CLA-155",
+    "weight": 8,
+    "dimensions": {
+      "width": 19.87,
+      "height": 16.73,
+      "depth": 11.07
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships in 1 month",
+    "availabilityStatus": "Low Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Very satisfied!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Logan Lee",
+        "reviewerEmail": "logan.lee@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Very dissatisfied!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Jack Ward",
+        "reviewerEmail": "jack.ward@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Julian James",
+        "reviewerEmail": "julian.james@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 18,
+    "meta": {
+      "createdAt": "2026-04-23T10:20:09.947Z",
+      "updatedAt": "2026-06-21T10:04:38.342Z",
+      "barcode": "5771263118885",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+  },
+  {
+    "id": 12,
+    "title": "Annibale Colombo Sofa",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "category": "furniture",
+    "price": 2499.99,
+    "discountPercentage": 14.4,
+    "rating": 3.92,
+    "stock": 60,
+    "tags": [
+      "furniture",
+      "sofas"
+    ],
+    "brand": "Annibale Colombo",
+    "sku": "FUR-ANN-ANN-012",
+    "weight": 6,
+    "dimensions": {
+      "width": 12.75,
+      "height": 20.55,
+      "depth": 19.06
+    },
+    "warrantyInformation": "Lifetime warranty",
+    "shippingInformation": "Ships in 1 week",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Very unhappy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Christian Perez",
+        "reviewerEmail": "christian.perez@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Fast shipping!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Lillian Bishop",
+        "reviewerEmail": "lillian.bishop@x.dummyjson.com"
+      },
+      {
+        "rating": 1,
+        "comment": "Poor quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Lillian Simmons",
+        "reviewerEmail": "lillian.simmons@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2024-10-15T17:11:42.387Z",
+      "updatedAt": "2025-05-26T20:53:48.329Z",
+      "barcode": "1777662847736",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+  },
+  {
+    "id": 8,
+    "title": "Dior J'adore",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "category": "fragrances",
+    "price": 89.99,
+    "discountPercentage": 14.72,
+    "rating": 3.8,
+    "stock": 98,
+    "tags": [
+      "fragrances",
+      "perfumes"
+    ],
+    "brand": "Dior",
+    "sku": "FRA-DIO-DIO-008",
+    "weight": 4,
+    "dimensions": {
+      "width": 27.67,
+      "height": 28.28,
+      "depth": 11.83
+    },
+    "warrantyInformation": "1 week warranty",
+    "shippingInformation": "Ships in 2 weeks",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Great value for money!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Nicholas Bailey",
+        "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great value for money!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Penelope Harper",
+        "reviewerEmail": "penelope.harper@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Emma Miller",
+        "reviewerEmail": "emma.miller@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 10,
+    "meta": {
+      "createdAt": "2025-11-22T12:24:29.033Z",
+      "updatedAt": "2026-05-11T22:03:20.337Z",
+      "barcode": "1445086097250",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp"
+  },
+  {
+    "id": 120,
+    "title": "Vaseline Men Body and Face Lotion",
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "category": "skin-care",
+    "price": 9.99,
+    "discountPercentage": 13.39,
+    "rating": 3.16,
+    "stock": 95,
+    "tags": [
+      "personal care",
+      "body lotion"
+    ],
+    "brand": "Vaseline",
+    "sku": "SKI-VAS-VAS-120",
+    "weight": 4,
+    "dimensions": {
+      "width": 21.83,
+      "height": 17.38,
+      "depth": 24.76
+    },
+    "warrantyInformation": "Lifetime warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Aria Ferguson",
+        "reviewerEmail": "aria.ferguson@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very pleased!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Nova Cooper",
+        "reviewerEmail": "nova.cooper@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Madison Collins",
+        "reviewerEmail": "madison.collins@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 9,
+    "meta": {
+      "createdAt": "2024-10-10T17:59:30.330Z",
+      "updatedAt": "2024-11-08T03:53:16.607Z",
+      "barcode": "8483207319090",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/2.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp"
+  },
+  {
+    "id": 45,
+    "title": "House Showpiece Plant",
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "category": "home-decoration",
+    "price": 39.99,
+    "discountPercentage": 7.46,
+    "rating": 4.67,
+    "stock": 28,
+    "tags": [
+      "home decor",
+      "artificial plants"
+    ],
+    "sku": "HOM-BRD-HOU-045",
+    "weight": 8,
+    "dimensions": {
+      "width": 8.55,
+      "height": 14.62,
+      "depth": 17.25
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 1 week",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Natalie Harris",
+        "reviewerEmail": "natalie.harris@x.dummyjson.com"
+      },
+      {
+        "rating": 1,
+        "comment": "Poor quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Max Russell",
+        "reviewerEmail": "max.russell@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very pleased!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Nolan Gonzalez",
+        "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "No return policy",
+    "minimumOrderQuantity": 3,
+    "meta": {
+      "createdAt": "2026-05-02T03:32:41.210Z",
+      "updatedAt": "2026-05-03T21:22:56.994Z",
+      "barcode": "8433795204995",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/2.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp"
+  },
+  {
+    "id": 174,
+    "title": "Prada Women Bag",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "category": "womens-bags",
+    "price": 599.99,
+    "discountPercentage": 14.09,
+    "rating": 2.71,
+    "stock": 75,
+    "tags": [
+      "fashion accessories",
+      "designer bags"
+    ],
+    "brand": "Prada",
+    "sku": "WOM-PRA-PRA-174",
+    "weight": 4,
+    "dimensions": {
+      "width": 21.84,
+      "height": 22.19,
+      "depth": 13.41
+    },
+    "warrantyInformation": "3 year warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 2,
+        "comment": "Would not buy again!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Caleb Perkins",
+        "reviewerEmail": "caleb.perkins@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great value for money!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Carter Baker",
+        "reviewerEmail": "carter.baker@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Highly recommended!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Lucas Ramirez",
+        "reviewerEmail": "lucas.ramirez@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "60 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-10-22T00:38:28.734Z",
+      "updatedAt": "2026-06-07T06:16:56.982Z",
+      "barcode": "9614237439330",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp"
+  },
+  {
+    "id": 156,
+    "title": "Green and Black Glasses",
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "category": "sunglasses",
+    "price": 34.99,
+    "discountPercentage": 1.01,
+    "rating": 4.55,
+    "stock": 24,
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "brand": "Fashion Shades",
+    "sku": "SUN-FAS-GRE-156",
+    "weight": 7,
+    "dimensions": {
+      "width": 26.13,
+      "height": 9.8,
+      "depth": 25.94
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 3,
+        "comment": "Waste of money!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Ava Taylor",
+        "reviewerEmail": "ava.taylor@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Disappointing product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Owen Sullivan",
+        "reviewerEmail": "owen.sullivan@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Highly impressed!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Victoria McDonald",
+        "reviewerEmail": "victoria.mcdonald@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 15,
+    "meta": {
+      "createdAt": "2026-01-21T17:59:14.446Z",
+      "updatedAt": "2026-06-26T15:58:18.341Z",
+      "barcode": "0635466237296",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp"
+  },
+  {
+    "id": 13,
+    "title": "Bedside Table African Cherry",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+    "category": "furniture",
+    "price": 299.99,
+    "discountPercentage": 19.09,
+    "rating": 2.87,
+    "stock": 64,
+    "tags": [
+      "furniture",
+      "bedside tables"
+    ],
+    "brand": "Furniture Co.",
+    "sku": "FUR-FUR-BED-013",
+    "weight": 2,
+    "dimensions": {
+      "width": 13.47,
+      "height": 24.99,
+      "depth": 27.35
+    },
+    "warrantyInformation": "5 year warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Aaliyah Hanson",
+        "reviewerEmail": "aaliyah.hanson@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Liam Smith",
+        "reviewerEmail": "liam.smith@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly recommended!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Avery Barnes",
+        "reviewerEmail": "avery.barnes@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 3,
+    "meta": {
+      "createdAt": "2025-01-02T18:14:51.517Z",
+      "updatedAt": "2025-11-03T04:42:17.912Z",
+      "barcode": "6441287925979",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+  },
+  {
+    "id": 9,
+    "title": "Dolce Shine Eau de",
+    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+    "category": "fragrances",
+    "price": 69.99,
+    "discountPercentage": 0.62,
+    "rating": 3.96,
+    "stock": 4,
+    "tags": [
+      "fragrances",
+      "perfumes"
+    ],
+    "brand": "Dolce & Gabbana",
+    "sku": "FRA-DOL-DOL-009",
+    "weight": 6,
+    "dimensions": {
+      "width": 27.28,
+      "height": 29.88,
+      "depth": 18.3
+    },
+    "warrantyInformation": "3 year warranty",
+    "shippingInformation": "Ships in 1 month",
+    "availabilityStatus": "Low Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Would buy again!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Mateo Bennett",
+        "reviewerEmail": "mateo.bennett@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly recommended!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Nolan Gonzalez",
+        "reviewerEmail": "nolan.gonzalez@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Aurora Lawson",
+        "reviewerEmail": "aurora.lawson@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 2,
+    "meta": {
+      "createdAt": "2024-11-19T07:56:01.798Z",
+      "updatedAt": "2025-02-01T07:08:45.512Z",
+      "barcode": "3023868210708",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 46,
+    "title": "Plant Pot",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "category": "home-decoration",
+    "price": 14.99,
+    "discountPercentage": 6.84,
+    "rating": 3.01,
+    "stock": 59,
+    "tags": [
+      "home decor",
+      "plant accessories"
+    ],
+    "sku": "HOM-BRD-PLA-046",
+    "weight": 9,
+    "dimensions": {
+      "width": 9.83,
+      "height": 20.28,
+      "depth": 13.49
+    },
+    "warrantyInformation": "Lifetime warranty",
+    "shippingInformation": "Ships in 3-5 business days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Fast shipping!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Vivian Carter",
+        "reviewerEmail": "vivian.carter@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very satisfied!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Ella Adams",
+        "reviewerEmail": "ella.adams@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Poor quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Liam Smith",
+        "reviewerEmail": "liam.smith@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 31,
+    "meta": {
+      "createdAt": "2026-02-23T06:40:47.721Z",
+      "updatedAt": "2026-07-10T13:33:31.734Z",
+      "barcode": "8477070578398",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/4.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp"
+  },
+  {
+    "id": 175,
+    "title": "White Faux Leather Backpack",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "category": "womens-bags",
+    "price": 39.99,
+    "discountPercentage": 15.2,
+    "rating": 3.36,
+    "stock": 39,
+    "tags": [
+      "fashion accessories",
+      "backpacks"
+    ],
+    "brand": "Urban Chic",
+    "sku": "WOM-URB-WHI-175",
+    "weight": 7,
+    "dimensions": {
+      "width": 14.31,
+      "height": 23.29,
+      "depth": 28.91
+    },
+    "warrantyInformation": "2 year warranty",
+    "shippingInformation": "Ships in 1 week",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Awesome product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Ava Harrison",
+        "reviewerEmail": "ava.harrison@x.dummyjson.com"
+      },
+      {
+        "rating": 1,
+        "comment": "Not as described!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Liam Garcia",
+        "reviewerEmail": "liam.garcia@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Great value for money!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Cameron Perez",
+        "reviewerEmail": "cameron.perez@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 7,
+    "meta": {
+      "createdAt": "2026-01-28T14:43:17.297Z",
+      "updatedAt": "2026-03-03T21:55:58.379Z",
+      "barcode": "8983558170212",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+  },
+  {
+    "id": 157,
+    "title": "Party Glasses",
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "category": "sunglasses",
+    "price": 19.99,
+    "discountPercentage": 11.22,
+    "rating": 2.79,
+    "stock": 86,
+    "tags": [
+      "eyewear",
+      "party glasses"
+    ],
+    "brand": "Fashion Fun",
+    "sku": "SUN-FAS-PAR-157",
+    "weight": 9,
+    "dimensions": {
+      "width": 19.59,
+      "height": 22.06,
+      "depth": 27.53
+    },
+    "warrantyInformation": "3 months warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Very pleased!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Levi Hicks",
+        "reviewerEmail": "levi.hicks@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Ariana Ross",
+        "reviewerEmail": "ariana.ross@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Samantha Howard",
+        "reviewerEmail": "samantha.howard@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "7 days return policy",
+    "minimumOrderQuantity": 39,
+    "meta": {
+      "createdAt": "2026-07-16T22:49:36.078Z",
+      "updatedAt": "2026-07-30T16:57:15.646Z",
+      "barcode": "8806276971112",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp"
+  },
+  {
+    "id": 14,
+    "title": "Knoll Saarinen Executive Conference Chair",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "category": "furniture",
+    "price": 499.99,
+    "discountPercentage": 2.01,
+    "rating": 4.88,
+    "stock": 26,
+    "tags": [
+      "furniture",
+      "office chairs"
+    ],
+    "brand": "Knoll",
+    "sku": "FUR-KNO-KNO-014",
+    "weight": 10,
+    "dimensions": {
+      "width": 13.81,
+      "height": 7.5,
+      "depth": 5.62
+    },
+    "warrantyInformation": "2 year warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 2,
+        "comment": "Waste of money!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Ella Cook",
+        "reviewerEmail": "ella.cook@x.dummyjson.com"
+      },
+      {
+        "rating": 2,
+        "comment": "Very dissatisfied!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Clara Berry",
+        "reviewerEmail": "clara.berry@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Would buy again!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Elena Long",
+        "reviewerEmail": "elena.long@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "60 days return policy",
+    "minimumOrderQuantity": 5,
+    "meta": {
+      "createdAt": "2025-07-05T18:32:17.642Z",
+      "updatedAt": "2025-09-13T11:11:13.923Z",
+      "barcode": "8919386859966",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+  },
+  {
+    "id": 10,
+    "title": "Gucci Bloom Eau de",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "category": "fragrances",
+    "price": 79.99,
+    "discountPercentage": 14.39,
+    "rating": 2.74,
+    "stock": 91,
+    "tags": [
+      "fragrances",
+      "perfumes"
+    ],
+    "brand": "Gucci",
+    "sku": "FRA-GUC-GUC-010",
+    "weight": 7,
+    "dimensions": {
+      "width": 20.92,
+      "height": 21.68,
+      "depth": 11.2
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships overnight",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 1,
+        "comment": "Very dissatisfied!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Cameron Perez",
+        "reviewerEmail": "cameron.perez@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very happy with my purchase!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Daniel Cook",
+        "reviewerEmail": "daniel.cook@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly impressed!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Addison Wright",
+        "reviewerEmail": "addison.wright@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "No return policy",
+    "minimumOrderQuantity": 2,
+    "meta": {
+      "createdAt": "2026-07-19T20:10:42.419Z",
+      "updatedAt": "2026-07-27T15:21:17.071Z",
+      "barcode": "3170832177880",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 47,
+    "title": "Table Lamp",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "category": "home-decoration",
+    "price": 49.99,
+    "discountPercentage": 7.09,
+    "rating": 3.55,
+    "stock": 9,
+    "tags": [
+      "home decor",
+      "lighting"
+    ],
+    "sku": "HOM-BRD-TAB-047",
+    "weight": 4,
+    "dimensions": {
+      "width": 8.98,
+      "height": 13.41,
+      "depth": 5.65
+    },
+    "warrantyInformation": "3 months warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Benjamin Foster",
+        "reviewerEmail": "benjamin.foster@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Would not recommend!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Sophia Jones",
+        "reviewerEmail": "sophia.jones@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Awesome product!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Natalie Harris",
+        "reviewerEmail": "natalie.harris@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "90 days return policy",
+    "minimumOrderQuantity": 2,
+    "meta": {
+      "createdAt": "2026-01-08T17:00:44.458Z",
+      "updatedAt": "2026-02-28T00:26:44.716Z",
+      "barcode": "8806138916048",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp"
+  },
+  {
+    "id": 176,
+    "title": "Women Handbag Black",
+    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "category": "womens-bags",
+    "price": 59.99,
+    "discountPercentage": 11.63,
+    "rating": 2.89,
+    "stock": 11,
+    "tags": [
+      "fashion accessories",
+      "handbags"
+    ],
+    "brand": "Elegance Collection",
+    "sku": "WOM-ELE-WOM-176",
+    "weight": 6,
+    "dimensions": {
+      "width": 29.76,
+      "height": 12.34,
+      "depth": 15.82
+    },
+    "warrantyInformation": "Lifetime warranty",
+    "shippingInformation": "Ships in 1 month",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Very pleased!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Natalie Price",
+        "reviewerEmail": "natalie.price@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Emily Johnson",
+        "reviewerEmail": "emily.johnson@x.dummyjson.com"
+      },
+      {
+        "rating": 1,
+        "comment": "Waste of money!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Henry Hill",
+        "reviewerEmail": "henry.hill@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "60 days return policy",
+    "minimumOrderQuantity": 9,
+    "meta": {
+      "createdAt": "2026-03-28T09:18:31.387Z",
+      "updatedAt": "2026-06-28T07:52:29.821Z",
+      "barcode": "4283648448769",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp"
+  },
+  {
+    "id": 158,
+    "title": "Sunglasses",
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "category": "sunglasses",
+    "price": 22.99,
+    "discountPercentage": 1.51,
+    "rating": 3.02,
+    "stock": 27,
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "brand": "Fashion Shades",
+    "sku": "SUN-FAS-SUN-158",
+    "weight": 1,
+    "dimensions": {
+      "width": 16.15,
+      "height": 24.59,
+      "depth": 10.31
+    },
+    "warrantyInformation": "3 year warranty",
+    "shippingInformation": "Ships in 3-5 business days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Would buy again!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Olivia Wilson",
+        "reviewerEmail": "olivia.wilson@x.dummyjson.com"
+      },
+      {
+        "rating": 2,
+        "comment": "Not worth the price!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Lillian Bishop",
+        "reviewerEmail": "lillian.bishop@x.dummyjson.com"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!",
+        "date": "2025-04-30T09:41:02.054Z",
+        "reviewerName": "Leah Henderson",
+        "reviewerEmail": "leah.henderson@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "60 days return policy",
+    "minimumOrderQuantity": 8,
+    "meta": {
+      "createdAt": "2025-05-31T01:18:39.338Z",
+      "updatedAt": "2026-08-18T20:27:59.071Z",
+      "barcode": "8850931201716",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp"
+  },
+  {
+    "id": 15,
+    "title": "Wooden Bathroom Sink With Mirror",
+    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+    "category": "furniture",
+    "price": 799.99,
+    "discountPercentage": 8.8,
+    "rating": 3.59,
+    "stock": 7,
+    "tags": [
+      "furniture",
+      "bathroom"
+    ],
+    "brand": "Bath Trends",
+    "sku": "FUR-BAT-WOO-015",
+    "weight": 10,
+    "dimensions": {
+      "width": 7.98,
+      "height": 8.88,
+      "depth": 28.46
+    },
+    "warrantyInformation": "3 year warranty",
+    "shippingInformation": "Ships in 3-5 business days",
+    "availabilityStatus": "Low Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Fast shipping!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Logan Torres",
+        "reviewerEmail": "logan.torres@x.dummyjson.com"
+      },
+      {
+        "rating": 5,
+        "comment": "Very pleased!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Aria Parker",
+        "reviewerEmail": "aria.parker@x.dummyjson.com"
+      },
+      {
+        "rating": 3,
+        "comment": "Poor quality!",
+        "date": "2025-04-30T09:41:02.053Z",
+        "reviewerName": "Dylan Wells",
+        "reviewerEmail": "dylan.wells@x.dummyjson.com"
+      }
+    ],
+    "returnPolicy": "60 days return policy",
+    "minimumOrderQuantity": 2,
+    "meta": {
+      "createdAt": "2024-10-08T09:12:20.659Z",
+      "updatedAt": "2026-08-22T08:09:35.091Z",
+      "barcode": "1958104402873",
+      "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+    },
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/3.webp"
+    ],
+    "thumbnail": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+  }
+]

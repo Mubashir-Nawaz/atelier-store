@@ -1,0 +1,33 @@
+:root {
+  /* Color palette — Warm editorial linen & espresso */
+  --bg: #f6f2eb;
+  --surface: #ede7dc;
+  --surface-raised: #fbf9f5;
+  --surface-deep: #e3dbce;
+
+  --ink: #1e1b18;
+  --ink-muted: #675f55;
+  --ink-subtle: #8b8276;
+
+  --border: #dbd2c4;
+  --border-strong: #c4b8a6;
+
+  --accent: #9b6f47;
+  --accent-dark: #7d5634;
+  --danger: #9f3a2e;
+  --success: #3e624b;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Spacing & rhythm */
+  --container: 1320px;
+  --gutter: clamp(1.25rem, 3.5vw, 3rem);
+  --header-height: 76px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+}
